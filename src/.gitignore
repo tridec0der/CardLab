@@ -1,0 +1,7 @@
+/out/
+/work/
+/node_modules/
+/__pycache__/
+*.obj
+*.exp
+*.lib
